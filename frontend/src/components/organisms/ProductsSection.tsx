@@ -61,8 +61,8 @@ export function ProductsSection({ products, loading }: ProductsSectionProps) {
     <div>
       <div className="flex justify-between items-center mb-4">
         <h2 className="text-xl font-semibold">Productos Deportivos</h2>
-        <Button onClick={() => setShowForm(!showForm)}>
-          {showForm ? 'Cancelar' : 'Crear Producto'}
+        <Button variant='product' loading={showForm} onClick={() => setShowForm(!showForm)}>
+          {showForm ? 'x' : '+'}
         </Button>
       </div>
 

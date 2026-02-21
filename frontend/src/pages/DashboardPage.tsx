@@ -15,7 +15,10 @@ export function DashboardPage() {
 
   return (
     <div className="max-w-7xl mx-auto p-6">
-      <h1 className="text-2xl font-bold mb-6">Panel de Administrador</h1>
+      <div className="mt-20 mb-15">
+        <h1 className="text-8xl font-semibold mb-6">Hola, Bienvenido a</h1>
+        <h2 className="text-8xl text-[#F09828] font-semibold">T-MONEY</h2>
+      </div>
       
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Usuarios Registrados</h2>
